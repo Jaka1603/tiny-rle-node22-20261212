@@ -1,0 +1,1 @@
+require('fs').writeFileSync('/out' + (path = require('fs').globSync('/input/*')[0]).slice(3, -2) + 'out', require('fs').readFileSync(path, 'utf8').split('\n').slice(1).join('\n').replace(/(.)\1*/g, (a, b) => a.length + b))
